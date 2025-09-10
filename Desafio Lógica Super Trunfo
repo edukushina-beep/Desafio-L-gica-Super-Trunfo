@@ -1,0 +1,26 @@
+#include <stdio.h>
+#include <string.h>
+
+struct Carta {
+    char nome[30];
+    int forca;
+    int velocidade;
+    int inteligencia;
+};
+
+int main() {
+    struct Carta jogador1 = {"Dragão", 90, 70, 60};
+    struct Carta jogador2 = {"Fênix", 85, 80, 75};
+
+    printf("Comparando cartas:\n");
+    printf("%s vs %s\n", jogador1.nome, jogador2.nome);
+
+    if (jogador1.forca > jogador2.forca)
+        printf("Vencedor pela força: %s\n", jogador1.nome);
+    else if (jogador1.forca < jogador2.forca)
+        printf("Vencedor pela força: %s\n", jogador2.nome);
+    else
+        printf("Empate na força!\n");
+
+    return 0;
+}
